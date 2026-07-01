@@ -1,0 +1,26 @@
+{
+  "name": "singlecellomicsagent",
+  "display_name": "SingleCellOmicsAgent",
+  "description": "MCP helper for AnnData, Scanpy, Seurat, cellxgene census, QC summaries, marker lookup, and guarded local single-cell analysis commands.",
+  "version": "0.1.0",
+  "entry_point": "singlecellomicsagent",
+  "repository": "https://github.com/BaranziniLab/SingleCellOmicsAgent",
+  "license": "Apache-2.0",
+  "tools_count": 6,
+  "env_vars": [
+    {
+      "key": "SINGLE_CELL_OMICS_LOG_LEVEL",
+      "required": false,
+      "auto_propagate": true,
+      "default": "INFO",
+      "description": "Logging level",
+      "secret": false
+    }
+  ],
+  "skills": [
+    {
+      "name": "single-cell-omics",
+      "description": "Use SingleCellOmicsAgent for single-cell omics tooling workflows, provenance, and guarded tool/API access."
+    }
+  ]
+}
