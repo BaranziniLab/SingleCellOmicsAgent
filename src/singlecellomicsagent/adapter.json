@@ -1,0 +1,38 @@
+{
+  "kit_spec": 1,
+  "service": "singlecell",
+  "service_title": "CZ CELLxGENE APIs",
+  "kind": "sunset",
+  "notice": {
+    "status": "superseded_by",
+    "replacement": "CellxGeneCensusAgent",
+    "replacement_id": "cellxgenecensusagent",
+    "reason": "Its cellxgene lookups are now part of CellxGeneCensusAgent. The local Python, Rscript and uv command runner is removed: use the Developer shell.",
+    "use_instead": "Install CellxGeneCensusAgent from BAAM. Run local Scanpy or Seurat code with the Developer extension."
+  },
+  "log_level_env": "SINGLE_CELL_OMICS_LOG_LEVEL",
+  "targets": [
+    {
+      "name": "cellxgene_census",
+      "base_url": "https://api.cellxgene.cziscience.com",
+      "get_routes": [
+        "/**"
+      ],
+      "examples": [
+        "/curation/v1/collections"
+      ]
+    },
+    {
+      "name": "cellxgene_discover",
+      "base_url": "https://api.cellxgene.cziscience.com/discover/v1",
+      "get_routes": [
+        "/**"
+      ],
+      "examples": [
+        "/collections"
+      ]
+    }
+  ],
+  "id": "singlecellomicsagent",
+  "display_name": "SingleCellOmicsAgent"
+}
