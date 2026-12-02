@@ -1,10 +1,12 @@
-# SingleCellOmicsAgent
+# Single Cell Omics
 
-Final release. CZ CELLxGENE Discover lookups, now part of CellxGeneCensusAgent, which replaces this extension. It keeps working until you switch, and gets no further updates. The local command runner is removed.
+A Biorouter extension for CZ CELLxGENE Discover.
+
+Final release. CZ CELLxGENE Discover lookups, now part of CellxGene Census, which replaces this extension. It keeps working until you switch, and gets no further updates. The local command runner is removed.
 
 Current version: **0.2.0**
 
-> **Sunset.** SingleCellOmicsAgent is now part of CellxGeneCensusAgent (BAAM id cellxgenecensusagent). This extension gets no further updates. Why: Its cellxgene lookups are now part of CellxGeneCensusAgent. The local Python, Rscript and uv command runner is removed: use the Developer shell. Use instead: Install CellxGeneCensusAgent from BAAM. Run local Scanpy or Seurat code with the Developer extension.
+> **Sunset.** Single Cell Omics is now part of CellxGene Census (BAAM id cellxgenecensusagent). This extension gets no further updates. Why: Its cellxgene lookups are now part of CellxGene Census. The local Python, Rscript and uv command runner is removed: use the Developer shell. Use instead: Install CellxGene Census from BAAM. Run local Scanpy or Seurat code with the Developer extension.
 
 This is a Biorouter extension (a `.brxt` bundle) built on the BRXT adapter kit
 1.0.0. Install it from BAAM in Biorouter, or from a file:
