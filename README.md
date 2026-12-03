@@ -59,6 +59,32 @@ workflow refuses any other tag. Do not edit `src/singlecellomicsagent/_kit/` or 
 they are vendored from the kit in the Biorouter repository
 (`scripts/brxt-adapter-kit/`, documented in `docs/extensions/brxt-adapter-kit.md`).
 
+## Provenance and credits
+
+Made by the Baranzini Lab (Wanjun Gu, UCSF).
+
+Original work of the Baranzini Lab.
+
+Its content now lives in cellxgenecensus.
+
+Version 0.2.0 was the final release under the historical ID `singlecellomicsagent`. The catalog lists the successor as CELLxGENE Census.
+
+The extension and the Biorouter BRXT adapter kit 1.0.0 used for this release are licensed under Apache-2.0.
+
+### Data and services
+
+The catalog credits the following services for version 0.1.0.
+
+- **CELLxGENE Discover API** was provided by Chan Zuckerberg Initiative (CZ CELLxGENE Discover). The successor extension’s NOTICE records CC BY 4.0 and calls for citation of the individual datasets used.
+
+### Contributors
+
+- Wanjun Gu, Baranzini Lab, UCSF: author
+
+This extension's copyright line and licence are in `LICENSE` and `NOTICE`.
+
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
+
 ## License
 
 Apache-2.0. See `LICENSE` and `NOTICE`.
